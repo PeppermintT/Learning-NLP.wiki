@@ -17,16 +17,17 @@ For example we don't see "magnolia wine".
 
 5) Frequency distributions
 Examples:
-fdist = FreqDist(samples) 	create a frequency distribution containing the given samples
-fdist['monstrous'] 	count of the number of times a given sample occurred
-fdist.freq('monstrous') 	frequency of a given sample
-fdist.N() 	total number of samples
-fdist.most_common(n) 	the n most common samples and their frequencies
-for sample in fdist: 	iterate over the samples
-fdist.max() 	sample with the greatest count
-fdist.tabulate() 	tabulate the frequency distribution
-fdist.plot() 	graphical plot of the frequency distribution
-fdist.plot(cumulative=True) 	cumulative plot of the frequency distribution
+
+* fdist = FreqDist(samples) 	create a frequency distribution containing the given samples
+* fdist['monstrous'] 	count of the number of times a given sample occurred
+* fdist.freq('monstrous') 	frequency of a given sample
+* fdist.N() 	total number of samples
+* fdist.most_common(n) 	the n most common samples and their frequencies
+* for sample in fdist: 	iterate over the samples
+* fdist.max() 	sample with the greatest count
+* fdist.tabulate() 	tabulate the frequency distribution
+* fdist.plot() 	graphical plot of the frequency distribution
+* fdist.plot(cumulative=True) 	cumulative plot of the frequency distribution
 
 ## 6) Language Understanding Technologies - Overview
 
