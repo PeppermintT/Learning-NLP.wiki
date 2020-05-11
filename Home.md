@@ -9,11 +9,14 @@ A concordance view shows us every occurrence of a given word, together with some
 
 3) Dispersion plot
 This determines the location of a word in the text: how many words from the beginning it appears. 
-This shows what comes throughout the text and what words periodically.
+This shows what comes throughout the text and what words periodically. It is probably most useful when comparing two or more texts.
 
 4) Lexical diversity
 A collocation is a sequence of words that occur together unusually often. Eg white wine. Collocations are resistant to substitution.
 For example we don't see "magnolia wine".
+
+Lexical richness can be measured by taking the len(of a text)/ len(set(text)).
+Basically set() is used to identify the unique words or items.
 
 5) Frequency distributions
 Examples:
