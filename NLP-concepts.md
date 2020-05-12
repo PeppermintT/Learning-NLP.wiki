@@ -1,1 +1,5 @@
-Welcome to the Learning-NLP wiki!
+Tokenization
+
+Lemmatization
+
+Stemming
